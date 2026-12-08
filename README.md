@@ -74,6 +74,6 @@ I'm always interested in collaborating on challenging development projects and h
 
 - **GitHub  :** https://github.com/ahmer-official92
 - **LinkedIn  :** https://www.linkedin.com/in/ahmer-mairaj92
-- **WhatsApp:** +923368570422
+- **WhatsApp :** +923368570422
 
 **Have a project in mind? Let's build something great together!**
